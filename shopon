@@ -374,7 +374,7 @@
         <div class="letter-title">It's my first wish, Maria. 💗</div>
         <div id="typedMessage"></div>
       </div>
-      <div class="footer">Made with love ❤️</div>
+      <div class="footer">Made with respect ❤️</div>
       <div class="button-row" id="restartRow" style="display:none">
         <button class="secondary" onclick="restartExperience()">Replay the Surprise ↻</button>
       </div>
